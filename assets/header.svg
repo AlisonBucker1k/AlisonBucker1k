@@ -37,3 +37,4 @@
     <text x="840" y="152" fill="#8b949e">mobile: <tspan fill="#a5d6ff">"React Native"</tspan>,</text>
     <text x="840" y="180" fill="#8b949e">combustivel: <tspan fill="#a5d6ff">"☕ + ⚡"</tspan>,</text>
     <text x="840" y="208" fill="#8b949e">empresa: <tspan fill="#a5d6ff">"BCKCode"</tspan></text>
+    <text x="820" y="236" fill="#e6edf3">};<tspan fill="#00D9FF">▌<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
