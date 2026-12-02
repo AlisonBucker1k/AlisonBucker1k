@@ -32,3 +32,4 @@
 
   <!-- code block -->
   <g font-family="Fira Code, Consolas, monospace" font-size="15" opacity="0.85">
+    <text x="820" y="96" fill="#7C3AED">const<tspan fill="#e6edf3"> alison = {</tspan></text>
