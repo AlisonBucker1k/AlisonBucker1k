@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" role="img" aria-label="Trajetória de 2021 a 2026: Laravel e ERPs, apps mobile, delivery e PDV, fintech e plataformas, IA em produtos, SaaS com IA">
+  <title>TRAJETÓRIA</title>
+  <defs>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="100" y1="0" x2="1100" y2="0">
+      <stop offset="0" stop-color="#22c55e"/>
+      <stop offset="0.5" stop-color="#00E5FF"/>
+      <stop offset="1" stop-color="#FF3CAC"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .y { font: 800 22px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; }
+    .t { font: 700 14.5px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #e6edf3; }
+    .d { font: 400 12.5px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #8b949e; }
+  </style>
+
+  <rect width="1200" height="290" rx="20" fill="#0d1117" stroke="#30363d"/>
+  <line x1="100" y1="96" x2="1100" y2="96" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+
+  <g text-anchor="middle">
+    <g class="s">
+      <text class="y" x="100" y="62" fill="#22c55e">2021</text>
+      <circle cx="100" cy="96" r="9" fill="#0d1117" stroke="#22c55e" stroke-width="3"/>
+      <text class="t" x="100" y="140">Laravel &amp; ERPs</text>
+      <text class="d" x="100" y="164">ERP, CRM e</text>
+      <text class="d" x="100" y="182">e-commerce em PHP</text>
+    </g>
+    <g class="s">
+      <text class="y" x="300" y="62" fill="#34d399">2022</text>
+      <circle cx="300" cy="96" r="9" fill="#0d1117" stroke="#34d399" stroke-width="3"/>
+      <text class="t" x="300" y="140">Apps &amp; APIs</text>
+      <text class="d" x="300" y="164">React, React Native</text>
+      <text class="d" x="300" y="182">e APIs REST</text>
+    </g>
+    <g class="s">
+      <text class="y" x="500" y="62" fill="#00E5FF">2023</text>
+      <circle cx="500" cy="96" r="9" fill="#0d1117" stroke="#00E5FF" stroke-width="3"/>
+      <text class="t" x="500" y="140">Delivery &amp; PDV</text>
+      <text class="d" x="500" y="164">App com Expo e frente</text>
+      <text class="d" x="500" y="182">de caixa em Electron</text>
+    </g>
+    <g class="s">
+      <text class="y" x="700" y="62" fill="#60a5fa">2024</text>
+      <circle cx="700" cy="96" r="9" fill="#0d1117" stroke="#60a5fa" stroke-width="3"/>
+      <text class="t" x="700" y="140">Fintech &amp; Plataformas</text>
+      <text class="d" x="700" y="164">Bancos digitais, marketplaces</text>
+      <text class="d" x="700" y="182">e painéis de gestão</text>
+    </g>
+    <g class="s">
+      <text class="y" x="900" y="62" fill="#a78bfa">2025</text>
+      <circle cx="900" cy="96" r="9" fill="#0d1117" stroke="#a78bfa" stroke-width="3"/>
+      <text class="t" x="900" y="140">IA nos Produtos</text>
+      <text class="d" x="900" y="164">E-commerce com IA, finanças</text>
+      <text class="d" x="900" y="182">e educação com IA</text>
+    </g>
+    <g class="s">
+      <text class="y" x="1100" y="62" fill="#FF3CAC">2026</text>
+      <circle cx="1100" cy="96" r="11" fill="#FF3CAC">
+        <animate attributeName="r" values="9;13;9" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <text class="t" x="1100" y="140">SaaS com IA</text>
+      <text class="d" x="1100" y="164">Next.js + Supabase,</text>
+      <text class="d" x="1100" y="182">CRMs e agentes de IA</text>
+    </g>
+  </g>
+
+  <text x="600" y="250" text-anchor="middle" font-family="Fira Code, Consolas, monospace" font-size="13" fill="#6e7681">// cada marco resume projetos reais dos meus repositórios</text>
+</svg>
