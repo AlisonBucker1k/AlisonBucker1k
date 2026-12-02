@@ -27,3 +27,4 @@
 
   <!-- scan line -->
   <rect x="0" y="0" width="1200" height="2" fill="#00D9FF" opacity="0.35">
+    <animate attributeName="y" values="0;318;0" dur="7s" repeatCount="indefinite"/>
