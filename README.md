@@ -30,6 +30,7 @@
 Um mero mortal que transforma café & energético em linhas de código ☕. Gosto de conhecer novas possibilidades, explorar tecnologias novas e usá-las para construir coisas legais, do backend ao app no celular, sem esquecer um bom trabalho de UX & UI.
 
 - 🔭 **Atualmente:** trabalhando em diversos projetos com a <a href="https://bckcode.com.br" target="_blank">BCKCode</a>
+- 🎯 **Foco:** sistemas web, CRMs, e-commerces, PDVs e apps mobile
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake-dark.svg" />
