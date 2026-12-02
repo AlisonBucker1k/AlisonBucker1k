@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Painel do GitHub: mais de 9.400 contribuições, 93 repositórios, 6 anos ativos, linguagens principais TypeScript, JavaScript e PHP">
+  <title>PAINEL GITHUB</title>
+  <defs>
+    <linearGradient id="b" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#00E5FF"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .f { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; }
+    .m { font-family: 'Fira Code', Consolas, monospace; }
+    .h { font-size: 15px; font-weight: 700; fill: #e6edf3; letter-spacing: 1px; }
+    .n { font-size: 30px; font-weight: 800; }
+    .l { font-size: 12px; fill: #8b949e; }
+    .v { font-size: 11px; fill: #c9d1d9; }
+  </style>
+
+  <rect width="1200" height="330" rx="20" fill="#0d1117" stroke="#30363d"/>
+
+  <!-- KPIs -->
+  <g class="f">
+    <text class="h" x="32" y="44">VISÃO GERAL</text>
+    <rect x="32" y="64" width="170" height="104" rx="12" fill="#00E5FF" fill-opacity="0.06" stroke="#00E5FF" stroke-opacity="0.35"/>
+    <text class="n" x="50" y="118" fill="#00E5FF">9.4k+</text>
+    <text class="l" x="50" y="146">contribuições</text>
+    <rect x="216" y="64" width="170" height="104" rx="12" fill="#7C3AED" fill-opacity="0.08" stroke="#7C3AED" stroke-opacity="0.45"/>
+    <text class="n" x="234" y="118" fill="#b794f6">93</text>
+    <text class="l" x="234" y="146">repositórios</text>
+    <rect x="32" y="184" width="170" height="104" rx="12" fill="#FF3CAC" fill-opacity="0.06" stroke="#FF3CAC" stroke-opacity="0.4"/>
+    <text class="n" x="50" y="238" fill="#ff7cc8">6 anos</text>
+    <text class="l" x="50" y="266">de commits (2021–2026)</text>
+    <rect x="216" y="184" width="170" height="104" rx="12" fill="#22c55e" fill-opacity="0.06" stroke="#22c55e" stroke-opacity="0.4"/>
+    <text class="n" x="234" y="238" fill="#4ade80">4x</text>
+    <text class="l" x="234" y="266">contribuições 2026 vs 2025</text>
+  </g>
+
+  <!-- contribuições por ano -->
+  <g class="f">
+    <text class="h" x="430" y="44">CONTRIBUIÇÕES POR ANO</text>
+    <line x1="430" y1="276" x2="790" y2="276" stroke="#30363d"/>
+    <g fill="url(#b)">
+      <rect class="grow" x="440" y="272" width="40" height="4" rx="3"/>
+      <rect class="grow" x="500" y="236" width="40" height="40" rx="3"/>
+      <rect class="grow" x="560" y="264" width="40" height="12" rx="3"/>
+      <rect class="grow" x="620" y="235" width="40" height="41" rx="3"/>
+      <rect class="grow" x="680" y="236" width="40" height="40" rx="3"/>
+      <rect class="grow" x="740" y="106" width="40" height="170" rx="3"/>
+    </g>
+    <g class="m v" text-anchor="middle">
+      <text x="460" y="264">124</text>
+      <text x="520" y="228">1.2k</text>
+      <text x="580" y="256">358</text>
+      <text x="640" y="227">1.3k</text>
+      <text x="700" y="228">1.2k</text>
+      <text x="760" y="98" fill="#00E5FF" font-weight="700">5.2k</text>
+    </g>
+    <g class="l" text-anchor="middle">
+      <text x="460" y="298">2021</text><text x="520" y="298">2022</text><text x="580" y="298">2023</text>
+      <text x="640" y="298">2024</text><text x="700" y="298">2025</text><text x="760" y="298">2026</text>
+    </g>
+  </g>
+
+  <!-- linguagens -->
+  <g class="f">
+    <text class="h" x="830" y="44">LINGUAGENS (POR REPO)</text>
+    <clipPath id="pill"><rect x="830" y="68" width="340" height="14" rx="7"/></clipPath>
+    <g clip-path="url(#pill)" class="fill">
+      <rect x="830" y="68" width="113" height="14" fill="#3178C6"/>
+      <rect x="943" y="68" width="93" height="14" fill="#F7DF1E"/>
+      <rect x="1036" y="68" width="49" height="14" fill="#777BB4"/>
+      <rect x="1085" y="68" width="28" height="14" fill="#FF2D20"/>
+      <rect x="1113" y="68" width="36" height="14" fill="#563d7c"/>
+      <rect x="1149" y="68" width="21" height="14" fill="#6e7681"/>
+    </g>
+    <g class="v">
+      <circle cx="838" cy="116" r="6" fill="#3178C6"/><text x="852" y="120">TypeScript</text><text class="m" x="1000" y="120" fill="#8b949e">33.3%</text>
+      <circle cx="838" cy="146" r="6" fill="#F7DF1E"/><text x="852" y="150">JavaScript</text><text class="m" x="1000" y="150" fill="#8b949e">27.4%</text>
+      <circle cx="838" cy="176" r="6" fill="#777BB4"/><text x="852" y="180">PHP</text><text class="m" x="1000" y="180" fill="#8b949e">14.3%</text>
+      <circle cx="838" cy="206" r="6" fill="#FF2D20"/><text x="852" y="210">Blade (Laravel)</text><text class="m" x="1000" y="210" fill="#8b949e">8.3%</text>
+      <circle cx="838" cy="236" r="6" fill="#563d7c"/><text x="852" y="240">CSS / SCSS</text><text class="m" x="1000" y="240" fill="#8b949e">10.7%</text>
+      <circle cx="838" cy="266" r="6" fill="#6e7681"/><text x="852" y="270">Python, HTML e outras</text><text class="m" x="1000" y="270" fill="#8b949e">6.0%</text>
+    </g>
+    <text class="l m" x="830" y="304" font-size="10">dados do GitHub · dez/2026</text>
+  </g>
+</svg>
