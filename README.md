@@ -61,6 +61,7 @@ Um mero mortal que transforma café & energético em linhas de código ☕. Gost
     <td width="50%" valign="top">
       <h3>🧾 Frente de Caixa</h3>
       <p>Sistema de frente de caixa (PDV) desktop feito com React + Electron, integrado a um app de delivery.</p>
+      <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake.svg" />
