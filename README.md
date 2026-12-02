@@ -34,6 +34,7 @@ Um mero mortal que transforma café & energético em linhas de código ☕. Gost
 - 🌱 **Estudando:** React, Laravel e música nas horas vagas
 - 👨🏻‍💻 **Projetos:** boa parte é privada, mas está tudo [aqui no GitHub](https://github.com/AlisonBucker1k?tab=repositories)
 - 🎸 **Fora do código:** guitarra e filmes de terror 🎥
+- 😡 **Fun fact:** hater de código mal indentado
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake-dark.svg" />
