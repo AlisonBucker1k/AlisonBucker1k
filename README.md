@@ -159,3 +159,4 @@ Um mero mortal que transforma café & energético em linhas de código ☕. Gost
 ---
 
 <div align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Obrigado pela visita"/>
