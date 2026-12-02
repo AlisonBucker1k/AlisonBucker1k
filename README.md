@@ -95,6 +95,7 @@ Um mero mortal que transforma café & energético em linhas de código ☕. Gost
         <img src="https://img.shields.io/badge/Blade-F05340?style=flat-square&logo=laravel&logoColor=white" />
         <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
       </p>
+    </td>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake.svg" />
