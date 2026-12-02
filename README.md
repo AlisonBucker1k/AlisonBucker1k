@@ -27,7 +27,7 @@
 **Desenvolvedor Full Stack · Web & Mobile**
 **Fundador da [BCKCode](https://bckcode.com.br)** · Brasil 🇧🇷
 
-<br><br>
+Um mero mortal que transforma café & energético em linhas de código ☕. Gosto de conhecer novas possibilidades, explorar tecnologias novas e usá-las para construir coisas legais, do backend ao app no celular, sem esquecer um bom trabalho de UX & UI.
 
 ### Divirta-se com meus commits!
 
