@@ -11,7 +11,7 @@
 </div>
 
 <div align="center">
-<br/>
+  <img src="./assets/header.svg" width="100%" alt="Alison Bucker - Desenvolvedor Full Stack"/>
 
 <img align="right" alt="GIF" src="https://retouchingcentral.com/wp-content/uploads/2019/03/matrix-10.gif" width="310px"/>
 
