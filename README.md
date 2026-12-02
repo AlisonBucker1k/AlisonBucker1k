@@ -33,6 +33,7 @@ Um mero mortal que transforma café & energético em linhas de código ☕. Gost
 - 🎯 **Foco:** sistemas web, CRMs, e-commerces, PDVs e apps mobile
 - 🌱 **Estudando:** React, Laravel e música nas horas vagas
 - 👨🏻‍💻 **Projetos:** boa parte é privada, mas está tudo [aqui no GitHub](https://github.com/AlisonBucker1k?tab=repositories)
+- 🎸 **Fora do código:** guitarra e filmes de terror 🎥
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake-dark.svg" />
