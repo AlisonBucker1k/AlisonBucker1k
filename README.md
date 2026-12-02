@@ -87,6 +87,7 @@ Um mero mortal que transforma café & energético em linhas de código ☕. Gost
         <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
       </p>
     </td>
+    <td width="50%" valign="top">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake.svg" />
