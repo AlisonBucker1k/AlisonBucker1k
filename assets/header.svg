@@ -22,3 +22,4 @@
   <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
   <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
   <circle cx="960" cy="160" r="220" fill="url(#glow)">
+    <animate attributeName="r" values="200;240;200" dur="6s" repeatCount="indefinite"/>
