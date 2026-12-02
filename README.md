@@ -21,7 +21,6 @@
 ---
 
 # 👨‍💻 Sobre Mim
-- 😡 &nbsp; Hater de códigos mal identados.
 
 ### 🔨 Linguagens e ferramentas:
 
