@@ -22,7 +22,7 @@
 
 # 👨‍💻 Sobre Mim
 
-### 🔨 Linguagens e ferramentas:
+## Alison Bucker
 
 <a href="https://bckcode.com.br/" target="_blank"> <img src="https://bckcode.com.br/assets/img/root/fav-icon.png" align="left" alt="git" height='42px'/></a>
 <a href="https://git-scm.com/" target="_blank"> <img src="https://laravel.com/img/logomark.min.svg" align="left" alt="git" height='42px'/> </a>
