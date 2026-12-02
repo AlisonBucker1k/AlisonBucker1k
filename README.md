@@ -29,7 +29,7 @@
 **Alison Bucker** · Engenheiro de IA & Desenvolvedor de Sistemas
 Fundador da **[BCKCode](https://bckcode.com.br)** · Brasil 🇧🇷
 
-Desde 2021 construo sistemas que rodam em produção: ERPs, CRMs, PDVs, e-commerces, fintechs e apps mobile. Hoje meu foco é **colocar IA para trabalhar dentro desses produtos**, com LLMs, agentes e automações que resolvem problema de negócio de verdade, não demo bonita.
+Desde 2014 construo sistemas que rodam em produção: ERPs, CRMs, PDVs, e-commerces, fintechs e apps mobile. Hoje meu foco é **colocar IA para trabalhar dentro desses produtos**, com LLMs, agentes e automações que resolvem problema de negócio de verdade, não demo bonita.
 
 - 🧠 **Foco atual:** IA aplicada, agentes autônomos e SaaS com IA
 - 🏗️ **Base sólida:** arquitetura de sistemas, APIs e banco de dados
