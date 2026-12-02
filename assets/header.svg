@@ -25,3 +25,4 @@
     <animate attributeName="r" values="200;240;200" dur="6s" repeatCount="indefinite"/>
   </circle>
 
+  <!-- scan line -->
