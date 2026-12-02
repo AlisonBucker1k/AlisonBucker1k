@@ -18,7 +18,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=640&lines=Desenvolvedor+Web+Full+Stack+%F0%9F%8C%90;Apps+mobile+com+React+Native+%F0%9F%93%B1;Laravel+%2B+React+%2B+Node.js+%F0%9F%9B%A0%EF%B8%8F;Hater+de+c%C3%B3digo+mal+indentado+%F0%9F%98%A1" alt="Typing SVG"/>
 </div>
 
-### 🧐 Mais Sobre Mim:
+---
 
 - 🔭 &nbsp; Atualmente trabalho em diversos projetos com a <a href="https://bckcode.com.br" target="_blank">BCKCode</a> 
 - 🌱 &nbsp; Estou estudando React, Laravel Framework e música nas horas vagas
