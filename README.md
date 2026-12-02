@@ -45,6 +45,7 @@ Um mero mortal que transforma café & energético em linhas de código ☕. Gost
     <img src="https://img.shields.io/badge/LINKEDIN-CONECTAR-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://bckcode.com.br" target="_blank">
+    <img src="https://img.shields.io/badge/BCKCODE-VISITAR-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="BCKCode" />
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake.svg" />
