@@ -20,7 +20,7 @@
 
 ---
 
-- 🔭 &nbsp; Atualmente trabalho em diversos projetos com a <a href="https://bckcode.com.br" target="_blank">BCKCode</a> 
+# 👨‍💻 Sobre Mim
 - 🌱 &nbsp; Estou estudando React, Laravel Framework e música nas horas vagas
 - 👨🏻‍💻 &nbsp; Parte dos meus projetos são privados e estão no [Github](https://github.com/AlisonBucker1k?tab=repositories)
 - 📚 &nbsp; Quando estou livre, gosto de tocar guitarra 🎸 e assistir filmes de terror 🎥
