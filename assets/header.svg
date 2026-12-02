@@ -24,3 +24,4 @@
   <circle cx="960" cy="160" r="220" fill="url(#glow)">
     <animate attributeName="r" values="200;240;200" dur="6s" repeatCount="indefinite"/>
   </circle>
+
