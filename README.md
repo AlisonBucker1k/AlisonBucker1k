@@ -82,6 +82,7 @@ Um mero mortal que transforma café & energético em linhas de código ☕. Gost
       <h3>📇 BCK CRM</h3>
       <p>CRM da BCKCode para gestão de clientes, funil e atendimento.</p>
       <p>
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake.svg" />
