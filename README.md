@@ -4,6 +4,7 @@
     <img src="https://komarev.com/ghpvc/?username=AlisonBucker1k&label=Visitas%20no%20Perfil&color=0e75b6&style=flat" alt="Visitas no Perfil">
   </a>
   <a href="https://github.com/AlisonBucker1k?tab=followers">
+    <img src="https://img.shields.io/github/followers/AlisonBucker1k?label=Seguidores&style=flat&logo=github" alt="Seguidores">
 
 Desenvolvedor Web Full Stack 🌐, Desenvolvedor de aplicativos mobile 📱 e apreciador de um bom trabalho de UX & UI design 🤩. Gosto de conhecer novas possíbilidades,  explorar novas tecnologias 💻 e aproveita-las para construir coisas legais 😎🆒🛠️.
 <br/>
