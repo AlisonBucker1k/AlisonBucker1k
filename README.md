@@ -21,7 +21,6 @@
 ---
 
 # 👨‍💻 Sobre Mim
-- 🌱 &nbsp; Estou estudando React, Laravel Framework e música nas horas vagas
 - 👨🏻‍💻 &nbsp; Parte dos meus projetos são privados e estão no [Github](https://github.com/AlisonBucker1k?tab=repositories)
 - 📚 &nbsp; Quando estou livre, gosto de tocar guitarra 🎸 e assistir filmes de terror 🎥
 - 😡 &nbsp; Hater de códigos mal identados.
