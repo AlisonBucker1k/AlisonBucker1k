@@ -26,3 +26,4 @@
   </circle>
 
   <!-- scan line -->
+  <rect x="0" y="0" width="1200" height="2" fill="#00D9FF" opacity="0.35">
