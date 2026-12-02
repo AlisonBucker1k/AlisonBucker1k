@@ -6,6 +6,7 @@
   <a href="https://github.com/AlisonBucker1k?tab=followers">
     <img src="https://img.shields.io/github/followers/AlisonBucker1k?label=Seguidores&style=flat&logo=github" alt="Seguidores">
   </a>
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-00D9FF?style=flat&labelColor=555555" alt="Status Online">
 
 Desenvolvedor Web Full Stack 🌐, Desenvolvedor de aplicativos mobile 📱 e apreciador de um bom trabalho de UX & UI design 🤩. Gosto de conhecer novas possíbilidades,  explorar novas tecnologias 💻 e aproveita-las para construir coisas legais 😎🆒🛠️.
 <br/>
