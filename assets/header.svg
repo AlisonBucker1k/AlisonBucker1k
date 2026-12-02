@@ -48,3 +48,4 @@
       <rect x="64" y="240" width="96" height="30" rx="15" fill="#00D9FF" fill-opacity="0.12" stroke="#00D9FF" stroke-opacity="0.5"/>
       <text x="112" y="260" fill="#00D9FF" text-anchor="middle">BACKEND</text>
       <rect x="170" y="240" width="104" height="30" rx="15" fill="#7C3AED" fill-opacity="0.15" stroke="#7C3AED" stroke-opacity="0.6"/>
+      <text x="222" y="260" fill="#b794f6" text-anchor="middle">FRONTEND</text>
