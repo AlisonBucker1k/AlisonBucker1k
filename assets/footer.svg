@@ -6,3 +6,4 @@
     </linearGradient>
   </defs>
   <rect width="1200" height="120" rx="18" fill="#0d1117"/>
+  <rect x="0" y="116" width="1200" height="4" fill="url(#f)"/>
