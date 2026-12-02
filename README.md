@@ -7,6 +7,7 @@
     <img src="https://img.shields.io/github/followers/AlisonBucker1k?label=Seguidores&style=flat&logo=github" alt="Seguidores">
   </a>
   <img src="https://img.shields.io/badge/STATUS-ONLINE-00D9FF?style=flat&labelColor=555555" alt="Status Online">
+  <img src="https://img.shields.io/badge/COMBUST%C3%8DVEL-CAF%C3%89%20%2B%20ENERG%C3%89TICO-7C3AED?style=flat&labelColor=555555" alt="Café + Energético">
 
 Desenvolvedor Web Full Stack 🌐, Desenvolvedor de aplicativos mobile 📱 e apreciador de um bom trabalho de UX & UI design 🤩. Gosto de conhecer novas possíbilidades,  explorar novas tecnologias 💻 e aproveita-las para construir coisas legais 😎🆒🛠️.
 <br/>
