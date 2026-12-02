@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Áreas de atuação: IA aplicada e LLMs, agentes e automação, arquitetura de sistemas, produtos web e mobile">
+  <title>ÁREAS DE ATUAÇÃO</title>
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00E5FF"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .card { fill: #0d1117; stroke: #30363d; }
+    .t { font: 700 19px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #e6edf3; }
+    .d { font: 400 13.5px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #8b949e; }
+    .k { font: 600 11px 'Fira Code', Consolas, monospace; letter-spacing: 1px; }
+    .ic { font: 30px 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif; }
+  </style>
+
+  <g class="c">
+    <rect class="card" x="8" y="8" width="282" height="284" rx="16"/>
+    <rect x="8" y="8" width="282" height="4" rx="2" fill="#00E5FF"/>
+    <text class="ic" x="32" y="68">🧠</text>
+    <text class="t" x="32" y="108">IA Aplicada &amp; LLMs</text>
+    <text class="d" x="32" y="140">Integração de modelos de</text>
+    <text class="d" x="32" y="160">linguagem em produtos reais:</text>
+    <text class="d" x="32" y="180">prompts, RAG, embeddings e</text>
+    <text class="d" x="32" y="200">respostas estruturadas.</text>
+    <text class="k" x="32" y="262" fill="#00E5FF">LLM · RAG · EMBEDDINGS</text>
+  </g>
+
+  <g class="c c2">
+    <rect class="card" x="310" y="8" width="282" height="284" rx="16"/>
+    <rect x="310" y="8" width="282" height="4" rx="2" fill="#7C3AED"/>
+    <text class="ic" x="334" y="68">🤖</text>
+    <text class="t" x="334" y="108">Agentes &amp; Automação</text>
+    <text class="d" x="334" y="140">Agentes com ferramentas,</text>
+    <text class="d" x="334" y="160">fluxos automatizados e bots</text>
+    <text class="d" x="334" y="180">que atendem, qualificam e</text>
+    <text class="d" x="334" y="200">executam tarefas sozinhos.</text>
+    <text class="k" x="334" y="262" fill="#b794f6">AGENTS · TOOLS · BOTS</text>
+  </g>
+
+  <g class="c c3">
+    <rect class="card" x="612" y="8" width="282" height="284" rx="16"/>
+    <rect x="612" y="8" width="282" height="4" rx="2" fill="#FF3CAC"/>
+    <text class="ic" x="636" y="68">🏗️</text>
+    <text class="t" x="636" y="108">Arquitetura de Sistemas</text>
+    <text class="d" x="636" y="140">CRMs, ERPs, PDVs, SaaS e</text>
+    <text class="d" x="636" y="160">e-commerces: do modelo de</text>
+    <text class="d" x="636" y="180">dados à API e ao deploy em</text>
+    <text class="d" x="636" y="200">produção.</text>
+    <text class="k" x="636" y="262" fill="#ff7cc8">SAAS · APIS · CLOUD</text>
+  </g>
+
+  <g class="c c4">
+    <rect class="card" x="914" y="8" width="278" height="284" rx="16"/>
+    <rect x="914" y="8" width="278" height="4" rx="2" fill="#22c55e"/>
+    <text class="ic" x="938" y="68">📱</text>
+    <text class="t" x="938" y="108">Produto Web &amp; Mobile</text>
+    <text class="d" x="938" y="140">Interfaces em React e Next.js,</text>
+    <text class="d" x="938" y="160">apps em React Native e</text>
+    <text class="d" x="938" y="180">desktop com Electron, com</text>
+    <text class="d" x="938" y="200">foco em UX &amp; UI.</text>
+    <text class="k" x="938" y="262" fill="#4ade80">REACT · NEXT · EXPO</text>
+  </g>
+</svg>
