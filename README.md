@@ -36,6 +36,7 @@ Um mero mortal que transforma café & energético em linhas de código ☕. Gost
 - 🎸 **Fora do código:** guitarra e filmes de terror 🎥
 - 😡 **Fun fact:** hater de código mal indentado
 
+---
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake.svg" />
