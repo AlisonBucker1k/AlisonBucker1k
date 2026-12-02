@@ -71,6 +71,7 @@ Um mero mortal que transforma café & energético em linhas de código ☕. Gost
       <h3>🛵 UuuShopping</h3>
       <p>Plataforma de delivery com painel administrativo, API e aplicativo mobile.</p>
       <p>
+        <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake.svg" />
