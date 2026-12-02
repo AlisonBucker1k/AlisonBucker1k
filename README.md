@@ -90,6 +90,7 @@ Um mero mortal que transforma café & energético em linhas de código ☕. Gost
     <td width="50%" valign="top">
       <h3>🛒 E-commerce Laravel</h3>
       <p>Loja virtual com Laravel. <a href="https://github.com/AlisonBucker1k/ecommerceLaravel">Ver repositório →</a></p>
+      <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake.svg" />
