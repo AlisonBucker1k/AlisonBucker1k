@@ -78,6 +78,7 @@ Um mero mortal que transforma café & energético em linhas de código ☕. Gost
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlisonBucker1k/AlisonBucker1k/main/dist/github-contribution-grid-snake.svg" />
