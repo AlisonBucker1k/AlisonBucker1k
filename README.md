@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/COMBUST%C3%8DVEL-CAF%C3%89%20%2B%20ENERG%C3%89TICO-7C3AED?style=flat&labelColor=555555" alt="Café + Energético">
 </div>
 
-Desenvolvedor Web Full Stack 🌐, Desenvolvedor de aplicativos mobile 📱 e apreciador de um bom trabalho de UX & UI design 🤩. Gosto de conhecer novas possíbilidades,  explorar novas tecnologias 💻 e aproveita-las para construir coisas legais 😎🆒🛠️.
+<div align="center">
 <br/>
 
 <img align="right" alt="GIF" src="https://retouchingcentral.com/wp-content/uploads/2019/03/matrix-10.gif" width="310px"/>
