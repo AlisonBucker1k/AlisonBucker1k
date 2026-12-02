@@ -20,3 +20,4 @@
     </radialGradient>
   </defs>
   <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
