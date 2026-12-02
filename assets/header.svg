@@ -35,3 +35,4 @@
     <text x="820" y="96" fill="#7C3AED">const<tspan fill="#e6edf3"> alison = {</tspan></text>
     <text x="840" y="124" fill="#8b949e">stack: <tspan fill="#a5d6ff">["Laravel", "React", "Node"]</tspan>,</text>
     <text x="840" y="152" fill="#8b949e">mobile: <tspan fill="#a5d6ff">"React Native"</tspan>,</text>
+    <text x="840" y="180" fill="#8b949e">combustivel: <tspan fill="#a5d6ff">"☕ + ⚡"</tspan>,</text>
