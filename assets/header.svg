@@ -40,3 +40,4 @@
     <text x="820" y="236" fill="#e6edf3">};<tspan fill="#00D9FF">▌<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
   </g>
 
+  <g font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">
