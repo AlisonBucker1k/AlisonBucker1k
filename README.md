@@ -21,7 +21,6 @@
 ---
 
 # 👨‍💻 Sobre Mim
-- 📚 &nbsp; Quando estou livre, gosto de tocar guitarra 🎸 e assistir filmes de terror 🎥
 - 😡 &nbsp; Hater de códigos mal identados.
 
 ### 🔨 Linguagens e ferramentas:
