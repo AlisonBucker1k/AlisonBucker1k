@@ -46,3 +46,4 @@
     <text x="64" y="215" fill="#e6edf3" font-size="24" font-weight="600">Desenvolvedor Full Stack · Web &amp; Mobile</text>
     <g font-size="14" font-weight="600">
       <rect x="64" y="240" width="96" height="30" rx="15" fill="#00D9FF" fill-opacity="0.12" stroke="#00D9FF" stroke-opacity="0.5"/>
+      <text x="112" y="260" fill="#00D9FF" text-anchor="middle">BACKEND</text>
